@@ -11,6 +11,9 @@ Books, articles, and software projects. The public homepage is [brianjester.gith
 
 - [Active Surveillance for Invasive Mold Disease — Four Hospitals, Atlanta, Georgia, 2020–2024](http://dx.doi.org/10.15585/mmwr.ss7505a1) - Sajewski ET, Mackey C, Thomas S, et al. *MMWR Surveill Summ* 2026;75(No. SS-5):1–19.
 
+## Guiness World Records
+- [Most Participants in an Online Generative AI Hackathon](https://www.guinnessworldrecords.com/world-records/776922-most-participants-in-an-online-generative-ai-hackathon), [Certificate](https://media.licdn.com/dms/image/v2/D562DAQHU87rUtlz5RQ/profile-treasury-document-images_1280/B56aJnHYfZGUAg-/1/1797026319708?e=1798070400&v=beta&t=PXpkwkPcOcHse2k_h6S3cPxgMZe4TQsnilYSOA63kA0)
+
 ## Wikipedia Articles
 
 - [Washi egg - Wikipedia](https://en.wikipedia.org/wiki/Washi_egg)
