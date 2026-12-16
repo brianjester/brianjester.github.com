@@ -18,6 +18,7 @@ Books, articles, and software projects. The public homepage is [brianjester.gith
 
 - [Washi egg - Wikipedia](https://en.wikipedia.org/wiki/Washi_egg)
 - [Pickled beet egg - Wikipedia](https://en.wikipedia.org/wiki/Pickled_beet_egg)
+- [GRIM (musical)](https://en.wikipedia.org/wiki/GRIM_(musical))
 
 ## Software Projects
 
